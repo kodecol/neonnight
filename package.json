@@ -22,7 +22,7 @@
     "build:lifecycle": "esbuild src/cli/lifecycle.ts --bundle --platform=node --format=esm --target=node22 --outfile=dist/lifecycle.mjs --external:mongodb --external:sharp --banner:js=\"import { createRequire } from 'module'; const require = createRequire(import.meta.url);\" --log-level=warning"
   },
   "dependencies": {
-    "cloudinary": "^2.11.0",
+    "cloudinary": "^2.12.0",
     "mongodb": "^7.7.0",
     "next": "15.5.28",
     "react": "19.3.1",
